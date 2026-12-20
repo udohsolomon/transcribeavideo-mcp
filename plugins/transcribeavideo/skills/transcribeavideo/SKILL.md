@@ -20,10 +20,10 @@ TranscribeAVideo breaks down how a public video is made and writes instructions 
 
 ## How the tools behave
 
-- A video that was transcribed before comes back at once. A new one can take a few minutes: when a tool answers status `processing`, wait `retry_after_seconds` and call `get_transcript`, or the same tool again, with the transcript_id. Asking again is never counted twice.
-- A long transcript comes a part at a time: pass `next_start_seconds` as `start_seconds` to read on. The result also has links to the whole file.
+- A video that was transcribed before comes back at once. A new one can take a few minutes: when a tool answers status `processing`, wait the seconds given in retry_after_seconds and call `get_transcript`, or the same tool again, with the transcript_id. Asking again is never counted twice.
+- A long transcript comes a part at a time: pass next_start_seconds as start_seconds to read on. The result also has links to the whole file.
 - New transcripts, summaries, translations and analyses use the person's account allowance for the day; ones that already exist are free, and so are the subtitle tools. A refusal names the plan, its number a day and when it starts again. Say so plainly; do not suggest buying anything.
-- Give the person the `page_url`, so they can open the transcript on the TranscribeAVideo website.
+- Give the person the page_url, so they can open the transcript on the TranscribeAVideo website.
 
 ## Safety
 
