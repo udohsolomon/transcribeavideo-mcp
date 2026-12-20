@@ -1,0 +1,19 @@
+{
+  "name": "transcribeavideo",
+  "owner": {
+    "name": "Solomon Udoh Amos",
+    "email": "hello@transcribeavideo.com"
+  },
+  "metadata": {
+    "description": "TranscribeAVideo plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "transcribeavideo",
+      "source": "./plugins/transcribeavideo",
+      "description": "Break down how a Reel, TikTok or other public video is made (hook, structure, shots, a prompt for a video model) and write instructions to rebuild it in code, with timed transcripts, summaries, translations and subtitle conversion.",
+      "category": "productivity",
+      "homepage": "https://transcribeavideo.com/developers"
+    }
+  ]
+}

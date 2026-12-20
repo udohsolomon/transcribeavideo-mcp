@@ -1,0 +1,23 @@
+{
+  "name": "transcribeavideo",
+  "displayName": "TranscribeAVideo",
+  "version": "1.0.0",
+  "description": "Break down how a Reel, TikTok or other public video is made (hook, structure, shots, a prompt for a video model) and write instructions to rebuild it in code, with timed transcripts, summaries, translations and subtitle conversion.",
+  "author": {
+    "name": "Solomon Udoh Amos",
+    "email": "hello@transcribeavideo.com"
+  },
+  "homepage": "https://transcribeavideo.com",
+  "repository": "https://github.com/udohsolomon/transcribeavideo-mcp",
+  "license": "MIT",
+  "keywords": [
+    "transcript",
+    "captions",
+    "srt",
+    "reels",
+    "tiktok",
+    "video-analysis",
+    "remotion",
+    "mcp"
+  ]
+}

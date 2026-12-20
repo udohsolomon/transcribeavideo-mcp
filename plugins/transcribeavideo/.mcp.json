@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "transcribeavideo": {
+      "type": "http",
+      "url": "https://transcribeavideo.com/mcp"
+    }
+  }
+}
